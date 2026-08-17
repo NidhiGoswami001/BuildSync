@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+
+# Build files
+dist/
+build/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Large ML artifacts
+*.pkl
+backend/ai_engine/dataset/*.csv
